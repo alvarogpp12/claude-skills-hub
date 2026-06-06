@@ -1,0 +1,30 @@
+[submodule "skills/design/design-for-ai"]
+	path = skills/design/design-for-ai
+	url = https://github.com/ryanthedev/design-for-ai
+[submodule "skills/design/refactoring-ui-skill"]
+	path = skills/design/refactoring-ui-skill
+	url = https://github.com/LovroPodobnik/refactoring-ui-skill
+[submodule "skills/design/refactoring-ui-plugin"]
+	path = skills/design/refactoring-ui-plugin
+	url = https://github.com/gnurio/refactoring-ui-plugin
+[submodule "skills/design/web-design"]
+	path = skills/design/web-design
+	url = https://github.com/KAOPU-XiaoPu/web-design
+[submodule "skills/design/frontend-design-toolkit"]
+	path = skills/design/frontend-design-toolkit
+	url = https://github.com/wilwaldon/Claude-Code-Frontend-Design-Toolkit
+[submodule "skills/design/anydesign"]
+	path = skills/design/anydesign
+	url = https://github.com/uxKero/anydesign
+[submodule "skills/design/design-with-claude"]
+	path = skills/design/design-with-claude
+	url = https://github.com/imsaif/design-with-claude
+[submodule "skills/design/libreUIUX"]
+	path = skills/design/libreUIUX
+	url = https://github.com/HermeticOrmus/LibreUIUX-Claude-Code
+[submodule "skills/design/awesome-claude-design"]
+	path = skills/design/awesome-claude-design
+	url = https://github.com/VoltAgent/awesome-claude-design
+[submodule "skills/design/claude-design-skill"]
+	path = skills/design/claude-design-skill
+	url = https://github.com/jiji262/claude-design-skill
